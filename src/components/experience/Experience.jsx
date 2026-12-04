@@ -18,40 +18,14 @@ import {
 const Experience = () => {
 
   const experiences = [
+ 
+
     {
       id: 1,
-      role: 'Backend Developer',
-      company: 'Zen Infotech',
-      period: 'April 2024 – November 2024',
-      duration: '7 Months',
-      type: 'Professional Experience',
-      icon: <FaNodeJs />,
-      accent: 'cyan',
-
-      description:
-        'Worked on backend application development, building RESTful APIs, implementing business logic, and managing database operations for real-world applications.',
-
-      responsibilities: [
-        'Developed and maintained RESTful APIs using Node.js and Express.js.',
-        'Implemented backend business logic and database operations.',
-        'Worked with MongoDB for data storage and management.',
-        'Integrated frontend applications with backend services.',
-        'Worked on manufacturing and campaign management application workflows.'
-      ],
-
-      technologies: [
-        { name: 'Node.js', icon: <FaNodeJs /> },
-        { name: 'Express.js', icon: <SiExpress /> },
-        { name: 'MongoDB', icon: <SiMongodb /> }
-      ]
-    },
-
-    {
-      id: 2,
       role: 'Full Stack Developer',
       company: 'Aapgs Private limited',
-      period: 'January 2025 – Present',
-      duration: '1 year 10 months',
+      period: 'January 2025 – November 2026',
+      duration: '1 year 11 months',
       type: 'Professional Experience',
       icon: <FaReact />,
       accent: 'purple',
