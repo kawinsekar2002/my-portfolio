@@ -79,10 +79,10 @@ const Projects = () => {
           name: 'MongoDB',
           icon: <SiMongodb />
         },
-        {
-          name: 'Angular',
-          icon: <FaAngular />
-        }
+         {
+      name: 'React',
+      icon: <FaReact />
+    }
       ],
 
       features: [
